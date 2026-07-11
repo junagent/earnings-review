@@ -1,0 +1,23 @@
+{
+  "name": "earnings-review-plugin",
+  "interface": {
+    "displayName": "earnings-review"
+  },
+  "plugins": [
+    {
+      "name": "earnings-review",
+      "source": {
+        "source": "local",
+        "path": "./skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "category": "investment",
+      "skills": [
+        "earnings-review"
+      ]
+    }
+  ]
+}
